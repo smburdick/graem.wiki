@@ -1,0 +1,1 @@
+Welcome to the Graem wiki. Check the sidebar for tips on contributing.
